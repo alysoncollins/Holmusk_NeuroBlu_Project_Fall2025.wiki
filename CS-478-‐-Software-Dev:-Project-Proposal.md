@@ -19,4 +19,10 @@ The team has prior experience with Python and data science workflows, which will
 ## Motivation
 Anomalous values in clinical data degrade analysis quality and can bias downstream models. For example, a decimal error in a glucose measurement could falsely suggest a reading, while an incorrect unit conversion could skew large patient cohorts. By detecting and flagging these anomalies, the system ensures better data quality, greater reproducibility, and higher confidence in results. 
 
+## Risks
+Potential risks with this project:
+* Learning Curve with Algorithms - While the team has experience in Python, advanced anomaly detection methods may require more research and experimentation.
+* Data Complexity - The OMOP CDM data may contain missing values, inconsistent units, or large-scale variability.
+* Scope and Timeline - Expanding all laboratory measures may stretch beyond the project timeline
+
  
