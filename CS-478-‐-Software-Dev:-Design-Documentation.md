@@ -1,3 +1,7 @@
+## UI Mockup
+Unlike a standard software project, our end product will not include a user interface. Because the focus of this project is on developing and validating a machine learning model for anomaly detection, the final output will be analytical rather than visual. The system’s success will be evaluated based on the model’s accuracy and effectiveness in identifying irregular or implausible laboratory values within the NeuroBlu dataset.
+
+Instead of a UI, our deliverables will consist of the trained anomaly detection model, performance metrics demonstrating its accuracy, and a remediation proposal outlining how flagged anomalies could be addressed to improve data quality. Visualizations generated through Python libraries will be used to support analysis and interpretation, but not as an interactive or user-facing interface.
 ## UML Component Diagram
 ![alt](https://github.com/alysoncollins/Holmusk_NeuroBlu_Project_Fall2025/blob/main/CS%20478%20-%20Software%20Dev/Component%20Diagram.jpg)
 The UML Component Diagram illustrates the end-to-end data pipeline. It begins with raw data ingestion, followed by preprocessing, feature engineering, and anomaly modeling. The model outputs scores that feed into review and visualization components, with bidirectional feedback loops for iterative refinement. System management supports configuration and oversight throughout the process. This diagram is ideal for communicating system behavior across teams, especially when bridging data science, engineering, and clinical review workflows.
